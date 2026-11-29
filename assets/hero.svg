@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
+<title id="title">Ravikrishna Manivannan — AI Engineering, Computer Vision and GPU Computing</title>
+<desc id="desc">A midnight-blue technical portfolio banner with neural network connections and a GPU-inspired processor illustration.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D17"/><stop offset=".56" stop-color="#101D30"/><stop offset="1" stop-color="#153B60"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#68B7FF" stop-opacity=".7"/><stop offset="1" stop-color="#3D78D8" stop-opacity=".06"/></linearGradient>
+  <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152B45"/><stop offset="1" stop-color="#0B1422"/></linearGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#8ABBE8" stroke-opacity=".075" stroke-width="1"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1600" height="480" rx="22" fill="url(#bg)"/>
+<rect width="1600" height="480" rx="22" fill="url(#grid)"/>
+<ellipse cx="1300" cy="220" rx="330" ry="250" fill="#2E83CE" opacity=".13" filter="url(#soft)"/>
+<path d="M0 400H1600" stroke="#8FC6F4" stroke-opacity=".14"/>
+<path d="M0 54H1600" stroke="#8FC6F4" stroke-opacity=".10"/>
+<g fill="none" stroke="#7ABEFF" stroke-opacity=".27" stroke-width="2">
+ <path d="M1050 100L1190 160L1320 92L1450 170L1540 112"/>
+ <path d="M1080 310L1200 240L1330 320L1460 250L1560 315"/>
+ <path d="M1190 160L1200 240M1320 92L1330 320M1450 170L1460 250"/>
+</g>
+<g fill="#8BCBFF">
+ <circle cx="1050" cy="100" r="5"/><circle cx="1190" cy="160" r="6"/><circle cx="1320" cy="92" r="5"/><circle cx="1450" cy="170" r="6"/><circle cx="1540" cy="112" r="4"/>
+ <circle cx="1080" cy="310" r="4"/><circle cx="1200" cy="240" r="5"/><circle cx="1330" cy="320" r="6"/><circle cx="1460" cy="250" r="5"/><circle cx="1560" cy="315" r="4"/>
+</g>
+<g transform="translate(1190 105)">
+ <rect x="0" y="0" width="250" height="250" rx="28" fill="url(#chip)" stroke="#79BFFF" stroke-opacity=".68" stroke-width="2"/>
+ <rect x="34" y="34" width="182" height="182" rx="17" fill="#0D1A2A" stroke="#4C91D1" stroke-opacity=".65" stroke-width="2"/>
+ <rect x="67" y="67" width="116" height="116" rx="11" fill="#173A5A" stroke="#9BD3FF" stroke-opacity=".85" stroke-width="2"/>
+ <path d="M88 88H162V162H88Z" fill="none" stroke="#B7E2FF" stroke-opacity=".55"/>
+ <path d="M0 55H-24M0 95H-24M0 135H-24M0 175H-24M0 215H-24M250 55H274M250 95H274M250 135H274M250 175H274M250 215H274M55 0V-24M95 0V-24M135 0V-24M175 0V-24M215 0V-24M55 250V274M95 250V274M135 250V274M175 250V274M215 250V274" stroke="#78BFFF" stroke-width="4" stroke-linecap="round"/>
+ <path d="M96 125H154M125 96V154" stroke="#D9F0FF" stroke-width="3" stroke-linecap="round"/>
+ <circle cx="125" cy="125" r="13" fill="#67B8FF"/>
+</g>
+<g fill="#B7D8F7" font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="92" y="116" font-size="19" letter-spacing="5" font-weight="600">ENGINEERING INTELLIGENCE</text>
+ <text x="88" y="207" fill="#F4F8FC" font-size="66" font-weight="750" letter-spacing="-1.5">RAVIKRISHNA</text>
+ <text x="88" y="278" fill="#F4F8FC" font-size="66" font-weight="750" letter-spacing="-1.5">MANIVANNAN</text>
+ <rect x="92" y="316" width="62" height="4" rx="2" fill="#70BFFF"/>
+ <text x="92" y="364" font-size="20" font-weight="600" letter-spacing="2.2">AI ENGINEERING  /  COMPUTER VISION  /  GPU COMPUTING</text>
+ <text x="92" y="414" fill="#8FAAC5" font-size="16" letter-spacing="1.5">RESEARCH  ·  SOFTWARE SYSTEMS  ·  COMPUTATIONAL THINKING</text>
+</g>
+</svg>
