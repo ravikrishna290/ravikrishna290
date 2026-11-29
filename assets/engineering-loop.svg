@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="250" viewBox="0 0 1400 250" role="img" aria-labelledby="t d">
+<title id="t">Engineering iteration loop</title><desc id="d">A four-stage loop: problem framing, research and design, implementation, and measurement and iteration.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0C1623"/><stop offset="1" stop-color="#142B43"/></linearGradient></defs>
+<rect width="1400" height="250" rx="18" fill="url(#b)" stroke="#345679"/>
+<g font-family="Arial,sans-serif">
+ <g transform="translate(42 55)"><rect width="275" height="132" rx="13" fill="#13263A" stroke="#47729A"/><text x="25" y="39" fill="#78BFFF" font-size="13" letter-spacing="2">01 / FRAME</text><text x="25" y="77" fill="#F3F7FB" font-size="23" font-weight="bold">Understand</text><text x="25" y="105" fill="#A8BDD2" font-size="14">Problem · constraints · outcome</text></g>
+ <g transform="translate(385 55)"><rect width="275" height="132" rx="13" fill="#13263A" stroke="#47729A"/><text x="25" y="39" fill="#78BFFF" font-size="13" letter-spacing="2">02 / INVESTIGATE</text><text x="25" y="77" fill="#F3F7FB" font-size="23" font-weight="bold">Research</text><text x="25" y="105" fill="#A8BDD2" font-size="14">Concepts · data · alternatives</text></g>
+ <g transform="translate(728 55)"><rect width="275" height="132" rx="13" fill="#13263A" stroke="#47729A"/><text x="25" y="39" fill="#78BFFF" font-size="13" letter-spacing="2">03 / IMPLEMENT</text><text x="25" y="77" fill="#F3F7FB" font-size="23" font-weight="bold">Engineer</text><text x="25" y="105" fill="#A8BDD2" font-size="14">Models · systems · interfaces</text></g>
+ <g transform="translate(1071 55)"><rect width="287" height="132" rx="13" fill="#172E49" stroke="#71BDF7"/><text x="25" y="39" fill="#78BFFF" font-size="13" letter-spacing="2">04 / VALIDATE</text><text x="25" y="77" fill="#F3F7FB" font-size="23" font-weight="bold">Measure &amp; iterate</text><text x="25" y="105" fill="#A8BDD2" font-size="14">Tests · evidence · improvement</text></g>
+</g>
+<g stroke="#77BFFF" stroke-width="3" fill="none" stroke-linecap="round"><path d="M322 121H374M366 113L376 121L366 129"/><path d="M665 121H717M709 113L719 121L709 129"/><path d="M1008 121H1060M1052 113L1062 121L1052 129"/></g>
+</svg>
