@@ -1,42 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="title desc">
-<title id="title">Ravikrishna Manivannan — AI Engineering, Computer Vision and GPU Computing</title>
-<desc id="desc">A midnight-blue technical portfolio banner with neural network connections and a GPU-inspired processor illustration.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="590" viewBox="0 0 1600 590" role="img" aria-labelledby="title desc">
+<title id="title">Ravikrishna Manivannan — AI Engineer, Computer Vision and GPU Computing</title>
+<desc id="desc">Cinematic midnight landscape with gold typography, a mountain horizon, a cloaked engineer silhouette, and subtle technical interface graphics.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080D17"/><stop offset=".56" stop-color="#101D30"/><stop offset="1" stop-color="#153B60"/></linearGradient>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#68B7FF" stop-opacity=".7"/><stop offset="1" stop-color="#3D78D8" stop-opacity=".06"/></linearGradient>
-  <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#152B45"/><stop offset="1" stop-color="#0B1422"/></linearGradient>
-  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#8ABBE8" stroke-opacity=".075" stroke-width="1"/></pattern>
-  <filter id="soft"><feGaussianBlur stdDeviation="34"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050A12"/><stop offset=".48" stop-color="#0B1725"/><stop offset="1" stop-color="#152A3D"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#223B50" stop-opacity=".05"/><stop offset=".55" stop-color="#7890A0" stop-opacity=".24"/><stop offset="1" stop-color="#D9A86B" stop-opacity=".07"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF1C9"/><stop offset=".42" stop-color="#D9AD63"/><stop offset="1" stop-color="#8E6535"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A83E36"/><stop offset="1" stop-color="#481B22"/></linearGradient>
+  <linearGradient id="mount" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344B5C"/><stop offset="1" stop-color="#0A121D"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#F4D6A2" stop-opacity=".92"/><stop offset=".3" stop-color="#D5A36A" stop-opacity=".34"/><stop offset="1" stop-color="#D5A36A" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9BB6C9" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1600" height="590" rx="20"/></clipPath>
 </defs>
-<rect width="1600" height="480" rx="22" fill="url(#bg)"/>
-<rect width="1600" height="480" rx="22" fill="url(#grid)"/>
-<ellipse cx="1300" cy="220" rx="330" ry="250" fill="#2E83CE" opacity=".13" filter="url(#soft)"/>
-<path d="M0 400H1600" stroke="#8FC6F4" stroke-opacity=".14"/>
-<path d="M0 54H1600" stroke="#8FC6F4" stroke-opacity=".10"/>
-<g fill="none" stroke="#7ABEFF" stroke-opacity=".27" stroke-width="2">
- <path d="M1050 100L1190 160L1320 92L1450 170L1540 112"/>
- <path d="M1080 310L1200 240L1330 320L1460 250L1560 315"/>
- <path d="M1190 160L1200 240M1320 92L1330 320M1450 170L1460 250"/>
-</g>
-<g fill="#8BCBFF">
- <circle cx="1050" cy="100" r="5"/><circle cx="1190" cy="160" r="6"/><circle cx="1320" cy="92" r="5"/><circle cx="1450" cy="170" r="6"/><circle cx="1540" cy="112" r="4"/>
- <circle cx="1080" cy="310" r="4"/><circle cx="1200" cy="240" r="5"/><circle cx="1330" cy="320" r="6"/><circle cx="1460" cy="250" r="5"/><circle cx="1560" cy="315" r="4"/>
-</g>
-<g transform="translate(1190 105)">
- <rect x="0" y="0" width="250" height="250" rx="28" fill="url(#chip)" stroke="#79BFFF" stroke-opacity=".68" stroke-width="2"/>
- <rect x="34" y="34" width="182" height="182" rx="17" fill="#0D1A2A" stroke="#4C91D1" stroke-opacity=".65" stroke-width="2"/>
- <rect x="67" y="67" width="116" height="116" rx="11" fill="#173A5A" stroke="#9BD3FF" stroke-opacity=".85" stroke-width="2"/>
- <path d="M88 88H162V162H88Z" fill="none" stroke="#B7E2FF" stroke-opacity=".55"/>
- <path d="M0 55H-24M0 95H-24M0 135H-24M0 175H-24M0 215H-24M250 55H274M250 95H274M250 135H274M250 175H274M250 215H274M55 0V-24M95 0V-24M135 0V-24M175 0V-24M215 0V-24M55 250V274M95 250V274M135 250V274M175 250V274M215 250V274" stroke="#78BFFF" stroke-width="4" stroke-linecap="round"/>
- <path d="M96 125H154M125 96V154" stroke="#D9F0FF" stroke-width="3" stroke-linecap="round"/>
- <circle cx="125" cy="125" r="13" fill="#67B8FF"/>
-</g>
-<g fill="#B7D8F7" font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="92" y="116" font-size="19" letter-spacing="5" font-weight="600">ENGINEERING INTELLIGENCE</text>
- <text x="88" y="207" fill="#F4F8FC" font-size="66" font-weight="750" letter-spacing="-1.5">RAVIKRISHNA</text>
- <text x="88" y="278" fill="#F4F8FC" font-size="66" font-weight="750" letter-spacing="-1.5">MANIVANNAN</text>
- <rect x="92" y="316" width="62" height="4" rx="2" fill="#70BFFF"/>
- <text x="92" y="364" font-size="20" font-weight="600" letter-spacing="2.2">AI ENGINEERING  /  COMPUTER VISION  /  GPU COMPUTING</text>
- <text x="92" y="414" fill="#8FAAC5" font-size="16" letter-spacing="1.5">RESEARCH  ·  SOFTWARE SYSTEMS  ·  COMPUTATIONAL THINKING</text>
+<g clip-path="url(#clip)">
+  <rect width="1600" height="590" fill="url(#bg)"/>
+  <rect width="1600" height="590" fill="url(#grid)"/>
+  <ellipse cx="1265" cy="240" rx="380" ry="260" fill="#B47E4D" opacity=".15" filter="url(#blur)"/>
+  <ellipse cx="1195" cy="292" rx="300" ry="220" fill="url(#sun)"/>
+  <rect width="1600" height="590" fill="url(#sky)"/>
+  <path d="M0 330L115 278L190 300L290 220L385 279L488 199L577 263L686 214L785 270L884 194L990 264L1090 220L1200 286L1315 208L1417 279L1500 228L1600 275V590H0Z" fill="#172B3B" opacity=".68"/>
+  <path d="M0 375L110 322L220 343L330 270L420 329L530 244L640 329L740 285L830 346L930 250L1040 332L1145 282L1240 347L1360 257L1460 322L1600 283V590H0Z" fill="url(#mount)"/>
+  <path d="M0 402L120 361L238 386L353 321L470 377L580 305L700 374L814 335L928 394L1050 306L1158 378L1288 318L1396 384L1514 330L1600 354V590H0Z" fill="#0B1521"/>
+  <path d="M0 470L120 420L250 449L370 397L482 448L600 407L710 462L836 414L960 470L1080 419L1200 463L1324 407L1450 448L1600 408V590H0Z" fill="#070D16"/>
+  <g fill="none" stroke="#D9B77E" stroke-opacity=".46">
+    <circle cx="1215" cy="250" r="148" stroke-width="1.2"/>
+    <circle cx="1215" cy="250" r="176" stroke-width=".8" stroke-dasharray="2 9"/>
+    <circle cx="1215" cy="250" r="205" stroke-width=".7" stroke-dasharray="1 15"/>
+    <path d="M1215 40V78M1215 422V460M1005 250H1043M1387 250H1425" stroke-width="1.5"/>
+  </g>
+  <g stroke="#E8C58F" stroke-opacity=".65" stroke-width="1">
+    <path d="M1215 59V82M1215 418V441M1024 250H1047M1383 250H1406"/>
+    <path d="M1067 102L1082 117M1348 383L1363 398M1363 102L1348 117M1082 383L1067 398"/>
+  </g>
+  <g opacity=".56" fill="#D6E2EB">
+    <circle cx="1080" cy="100" r="1.5"/><circle cx="1155" cy="68" r="1.2"/><circle cx="1333" cy="92" r="1.6"/><circle cx="1450" cy="144" r="1.3"/><circle cx="1023" cy="190" r="1.1"/><circle cx="1400" cy="330" r="1.3"/>
+  </g>
+  <!-- distant cliff -->
+  <path d="M1260 438L1300 382L1321 375L1340 340L1356 328L1373 281L1392 276L1406 310L1435 326L1453 371L1495 388L1530 438Z" fill="#08111A"/>
+  <!-- figure -->
+  <g transform="translate(1322 158)">
+    <path d="M56 34C47 14 58 0 76 0C92 0 100 16 94 34L86 49L60 50Z" fill="#080D13"/>
+    <path d="M58 43L92 44L107 81L132 156L106 205L91 232L30 232L19 188L31 128L24 88Z" fill="#080D13"/>
+    <path d="M54 53L29 82L7 145L28 160L58 113L80 102L94 154L122 176L147 146L113 86L91 53Z" fill="#111B26"/>
+    <path d="M86 49C114 66 127 96 132 128C121 142 116 162 105 188L75 200L67 132L48 97Z" fill="#121E2A"/>
+    <path d="M42 55C70 65 89 87 104 106C90 127 72 147 57 170C39 152 25 132 16 112Z" fill="url(#red)"/>
+    <path d="M85 75C111 87 143 105 168 120L187 146C150 140 118 128 94 111Z" fill="#7C2E2A"/>
+    <path d="M96 106C126 118 160 128 194 132L175 150C143 143 116 134 91 123Z" fill="#4B1D23"/>
+    <path d="M34 214L30 257L14 283L42 286L65 260L68 215Z" fill="#080D13"/>
+    <path d="M86 213L100 251L122 278L151 276L144 260L121 241L115 204Z" fill="#080D13"/>
+    <path d="M9 281L44 281L49 292L2 295Z" fill="#050A0F"/>
+    <path d="M120 273L153 271L163 283L112 288Z" fill="#050A0F"/>
+  </g>
+  <path d="M1238 459L1280 425L1333 439L1380 421L1427 445L1493 429L1575 463V590H1160Z" fill="#050A10"/>
+  <path d="M1207 471L1260 450L1305 466L1350 445L1408 463L1460 444L1532 468" fill="none" stroke="#A17B50" stroke-opacity=".34" stroke-width="2"/>
+  <!-- top micro-labels -->
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="64" y="55" font-size="15" letter-spacing="4" fill="#9BC5E2">RAVIKRISHNA290</text>
+    <path d="M245 49H330" stroke="#B78B54" stroke-width="1"/>
+    <text x="1530" y="52" text-anchor="end" font-size="13" letter-spacing="3.2" fill="#E8D9BE">AI  /  CV  /  GPU  /  ENGINEERING</text>
+  </g>
+  <!-- monogram and identity -->
+  <g transform="translate(70 128)">
+    <path d="M0 86L48 0H112L65 25L34 88L78 63L54 120H0Z" fill="url(#gold)" opacity=".95"/>
+    <path d="M44 48L105 16" stroke="#FFF0C9" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M127 -3V128" stroke="#C69A60" stroke-opacity=".5" stroke-width="1"/>
+  </g>
+  <g font-family="Georgia,Times New Roman,serif" fill="#F5EBDD">
+    <text x="235" y="205" font-size="66" letter-spacing="2.2">RAVIKRISHNA</text>
+    <text x="235" y="278" font-size="66" letter-spacing="2.2">MANIVANNAN</text>
+  </g>
+  <path d="M236 307H750" stroke="url(#gold)" stroke-width="2" opacity=".8"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#EAD7B9">
+    <text x="238" y="356" font-size="23" letter-spacing="4.3">AI ENGINEER  ·  COMPUTER VISION  ·  GPU COMPUTING</text>
+    <text x="238" y="403" font-size="18" letter-spacing="1.2" fill="#B9C5D0">Building intelligent systems through research and engineering.</text>
+  </g>
+  <!-- bottom divider and domains -->
+  <path d="M64 470H1536" stroke="#B58A55" stroke-opacity=".4"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(74 495)">
+      <rect x="0" y="0" width="30" height="30" rx="4" fill="none" stroke="#D9AD6C" stroke-width="1.7"/>
+      <path d="M8 -6V0M15 -6V0M22 -6V0M8 30V36M15 30V36M22 30V36M-6 8H0M-6 15H0M-6 22H0M30 8H36M30 15H36M30 22H36" stroke="#D9AD6C" stroke-width="2"/>
+      <text x="52" y="15" fill="#F1E8DA" font-size="19" font-weight="600">AI / ML</text>
+      <text x="52" y="39" fill="#9EADBB" font-size="13">Models · experimentation</text>
+    </g>
+    <path d="M385 490V548" stroke="#B58A55" stroke-opacity=".35"/>
+    <g transform="translate(420 494)">
+      <path d="M0 17C15 -1 38 -1 54 17C38 35 15 35 0 17Z" fill="none" stroke="#D9AD6C" stroke-width="2"/>
+      <circle cx="27" cy="17" r="8" fill="none" stroke="#D9AD6C" stroke-width="2"/>
+      <text x="70" y="15" fill="#F1E8DA" font-size="19" font-weight="600">Computer Vision</text>
+      <text x="70" y="39" fill="#9EADBB" font-size="13">Perception · visual intelligence</text>
+    </g>
+    <path d="M790 490V548" stroke="#B58A55" stroke-opacity=".35"/>
+    <g transform="translate(825 494)">
+      <path d="M27 0L52 14L27 28L2 14Z M2 27L27 41L52 27 M2 40L27 54L52 40" fill="none" stroke="#D9AD6C" stroke-width="2"/>
+      <text x="70" y="15" fill="#F1E8DA" font-size="19" font-weight="600">GPU Computing</text>
+      <text x="70" y="39" fill="#9EADBB" font-size="13">CUDA · parallelism · acceleration</text>
+    </g>
+    <path d="M1195 490V548" stroke="#B58A55" stroke-opacity=".35"/>
+    <g transform="translate(1230 494)">
+      <path d="M0 2L28 28M28 2L0 28M43 2H58V28H43" fill="none" stroke="#D9AD6C" stroke-width="2.3"/>
+      <text x="76" y="15" fill="#F1E8DA" font-size="19" font-weight="600">AI Systems</text>
+      <text x="76" y="39" fill="#9EADBB" font-size="13">End-to-end · practical engineering</text>
+    </g>
+  </g>
 </g>
 </svg>
